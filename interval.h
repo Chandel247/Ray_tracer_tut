@@ -13,6 +13,10 @@ class interval{
         }
 
         bool contains(double x) const{
+            return min<=x && x<=max;
+        }
+
+        bool surrounds(double x) const{
             return min<x && x<max;
         }
 
